@@ -1,0 +1,112 @@
+.story {
+  height: 520vh;
+  background: #000;
+  position: relative;
+}
+
+.story-pin {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  overflow: hidden;
+  background: #000;
+}
+
+.story-frame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+}
+
+.story-frame[data-frame="0"] {
+  opacity: 1;
+}
+
+.story-ui {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 2;
+  padding: 0 6vw 28px;
+  text-align: center;
+  color: #f5f1e8;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0));
+  font-family: Poppins, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.story-steps {
+  display: flex;
+  justify-content: center;
+  gap: 22px;
+  margin: 0 0 14px;
+  padding: 0;
+  list-style: none;
+  font-size: 12px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.story-steps li {
+  color: rgba(245, 241, 232, 0.45);
+}
+
+.story-steps li.is-on {
+  color: #c9a961;
+}
+
+.story-caption {
+  margin: 0 auto;
+  max-width: 22ch;
+  font-size: clamp(22px, 3vw, 34px);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+
+.story-bar {
+  width: min(220px, 46vw);
+  height: 2px;
+  margin: 18px auto 0;
+  background: rgba(245, 241, 232, 0.28);
+}
+
+.story-bar span {
+  display: block;
+  height: 100%;
+  width: 0;
+  background: #c9a961;
+}
+
+.story-note {
+  margin: 10px 0 0;
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(245, 241, 232, 0.7);
+}
+
+@media (max-width: 800px) {
+  .story {
+    height: 420vh;
+  }
+
+  .story-steps {
+    gap: 10px;
+    font-size: 10px;
+    letter-spacing: 0.12em;
+  }
+
+  .story-ui {
+    padding-bottom: max(88px, calc(72px + env(safe-area-inset-bottom)));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .story {
+    height: 100svh;
+  }
+}

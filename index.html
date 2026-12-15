@@ -10,6 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="story.css">
   <meta property="og:title" content="IBB Landscaping — The yard, finished.">
   <meta property="og:description" content="Design and build for Austin yards, including xeriscaping. Free consultation. (512) 333-0674.">
   <meta property="og:image" content="photos/plan.jpg">
@@ -29,22 +30,26 @@
     </div>
   </header>
 
-  <section class="hero" id="start" data-hero>
-    <div class="hero-media">
-      <img src="photos/plan.jpg" alt="Overhead of a finished yard: a wood deck, curved lawn, gravel path, and a clipped shrub set in stone." data-hero-img fetchpriority="high">
-    </div>
-    <div class="shade"></div>
-    <div class="hero-copy">
-      <span class="tick" aria-hidden="true"></span>
-      <p class="kicker">IBB Landscaping</p>
-      <h1>The yard, finished.</h1>
-      <p class="lede">Designed and built for Austin, from the first walk to the last plant.</p>
-      <div class="hero-actions">
-        <a class="pill" href="tel:+15123330674">Free consult</a>
-        <a class="quiet" href="tel:+15123330674">(512) 333-0674</a>
+  <section class="story" id="start" data-story>
+    <div class="story-pin">
+      <img class="story-frame" src="photos/story/site.jpg" alt="A raw dirt backyard beside a new house, before any landscaping." data-frame="0" fetchpriority="high">
+      <img class="story-frame" src="photos/story/model.jpg" alt="White clay model of a luxury pool, lounge, and outdoor kitchen." data-frame="1">
+      <img class="story-frame" src="photos/story/built.jpg" alt="Photoreal render of the same luxury backyard with a pool, palms, and lounge chairs." data-frame="2">
+      <img class="story-frame" src="photos/story/plan.jpg" alt="Gold line drawing of the pool, house, and outdoor kitchen on black." data-frame="3">
+      <img class="story-frame" src="photos/story/built.jpg" alt="The finished luxury backyard, ready to build." data-frame="4">
+      <div class="story-ui">
+        <ol class="story-steps">
+          <li data-step="0">Site</li>
+          <li data-step="1">Model</li>
+          <li data-step="2">Design</li>
+          <li data-step="3">Plan</li>
+          <li data-step="4">Built</li>
+        </ol>
+        <p class="story-caption" data-story-caption>A raw backyard. Nothing finished yet.</p>
+        <div class="story-bar" aria-hidden="true"><span data-story-bar></span></div>
+        <p class="story-note">A sample luxury yard. Scroll to move from dirt to done.</p>
       </div>
     </div>
-    <p class="scroll-hint">Scroll</p>
   </section>
 
   <section class="sheet" id="feeling">

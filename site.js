@@ -1,4 +1,46 @@
 (function () {
+  var story = document.querySelector("[data-story]");
+  if (story) {
+    var frames = story.querySelectorAll(".story-frame");
+    var steps = story.querySelectorAll("[data-step]");
+    var storyCaption = story.querySelector("[data-story-caption]");
+    var bar = story.querySelector("[data-story-bar]");
+    var lines = [
+      "A raw backyard. Nothing finished yet.",
+      "We model the yard before anyone digs.",
+      "Color, water, and shade.",
+      "The plan you can build from.",
+      "Then the crew builds it."
+    ];
+    var reduceStory = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    function paintStory() {
+      var total = story.offsetHeight - window.innerHeight;
+      var scrolled = Math.min(Math.max(-story.getBoundingClientRect().top, 0), Math.max(total, 0));
+      var p = total > 0 ? scrolled / total : 1;
+      if (reduceStory) p = 1;
+      var scaled = p * (frames.length - 1);
+      var index = Math.min(frames.length - 1, Math.floor(scaled + 0.001));
+      var frac = scaled - Math.floor(scaled);
+      if (index >= frames.length - 1) frac = 0;
+      frames.forEach(function (frame, n) {
+        var opacity = 0;
+        if (n === index) opacity = 1 - frac;
+        if (n === index + 1) opacity = frac;
+        frame.style.opacity = String(opacity);
+      });
+      steps.forEach(function (step, n) {
+        step.classList.toggle("is-on", n === Math.min(frames.length - 1, Math.round(scaled)));
+      });
+      storyCaption.textContent = lines[Math.min(frames.length - 1, Math.round(scaled))];
+      bar.style.width = (p * 100) + "%";
+    }
+
+    paintStory();
+    window.addEventListener("scroll", paintStory, { passive: true });
+    window.addEventListener("resize", paintStory);
+  }
+
   var dialog = document.querySelector("[data-lightbox]");
   var shot = dialog.querySelector("img");
   var caption = dialog.querySelector("p");

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IBB Deal Flow</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <header class="top">
+    <div>
+      <p class="brand">IBB</p>
+      <h1>Deal Flow</h1>
+    </div>
+    <div class="who">
+      <span>Isaiah</span>
+      <small>Owner · preview, Clerk later</small>
+    </div>
+  </header>
+  <p class="flash" data-flash hidden></p>
+  <div class="filters">
+    <button type="button" data-filter="All" class="is-on">All</button>
+    <button type="button" data-filter="Qualified">Qualified</button>
+    <button type="button" data-filter="Needs info">Needs info</button>
+    <button type="button" data-filter="Disqualified">Disqualified</button>
+  </div>
+  <div class="board" data-board></div>
+  <script src="deals.js"></script>
+  <script src="dashboard.js"></script>
+</body>
+</html>

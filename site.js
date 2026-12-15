@@ -10,9 +10,7 @@
       "We clear it and level it.",
       "We model it before anyone digs.",
       "We hand you the plan.",
-      "This is the yard you walk out to.",
-      "Pavers. Charcoal pebbles in every joint.",
-      "Granite, steel, and plants that can take the heat."
+      "This is the yard you walk out to."
     ];
     var reduceStory = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 

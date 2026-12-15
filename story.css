@@ -1,5 +1,5 @@
 .story {
-  height: 700vh;
+  height: 520vh;
   background: #000;
   position: relative;
 }
@@ -120,7 +120,7 @@
 
 @media (max-width: 800px) {
   .story {
-    height: 640vh;
+    height: 420vh;
   }
 
   .story-steps {
@@ -174,13 +174,14 @@
   min-height: 80vh;
   display: grid;
   align-content: center;
-  justify-items: start;
+  justify-items: center;
+  text-align: center;
   padding: 16vh 8vw;
   font-family: Poppins, -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
 .payoff h2 {
-  margin: 0;
+  margin: 0 auto;
   max-width: 14ch;
   font-size: clamp(40px, 6vw, 76px);
   line-height: 0.98;
@@ -190,7 +191,7 @@
 
 .payoff p {
   max-width: 36ch;
-  margin: 18px 0 0;
+  margin: 18px auto 0;
   font-size: 17px;
   line-height: 1.45;
   color: rgba(245, 241, 232, 0.78);
@@ -198,11 +199,12 @@
 
 .offer {
   list-style: none;
-  margin: 22px 0 0;
+  margin: 22px auto 0;
   padding: 0;
   display: grid;
   gap: 10px;
-  max-width: 40ch;
+  max-width: 28ch;
+  justify-items: center;
 }
 
 .offer li {
@@ -215,6 +217,7 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
+  justify-content: center;
   gap: 16px;
   margin-top: 28px;
 }

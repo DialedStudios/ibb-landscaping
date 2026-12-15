@@ -6,11 +6,11 @@
     var storyCaption = story.querySelector("[data-story-caption]");
     var bar = story.querySelector("[data-story-bar]");
     var lines = [
-      "A raw backyard. Nothing finished yet.",
-      "We model the yard before anyone digs.",
-      "Color, water, and shade.",
-      "The plan you can build from.",
-      "Then the crew builds it."
+      "The yard you have.",
+      "We clear it and level it.",
+      "The yard, in the model.",
+      "The plan you build from.",
+      "The yard you host in."
     ];
     var reduceStory = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 

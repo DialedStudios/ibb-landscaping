@@ -31,10 +31,10 @@
   right: 0;
   bottom: 0;
   z-index: 2;
-  padding: 0 6vw 28px;
+  padding: 72px 6vw 28px;
   text-align: center;
   color: #f5f1e8;
-  background: linear-gradient(to top, rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0));
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.78) 18%, rgba(0, 0, 0, 0));
   font-family: Poppins, -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
@@ -60,7 +60,7 @@
 
 .story-caption {
   margin: 0 auto;
-  max-width: 22ch;
+  max-width: 18em;
   font-size: clamp(22px, 3vw, 34px);
   font-weight: 500;
   letter-spacing: -0.02em;
@@ -81,12 +81,41 @@
   background: #c9a961;
 }
 
+.story-book {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  margin-top: 16px;
+  padding: 0 18px;
+  border-radius: 999px;
+  background: #c9a961;
+  color: #000;
+  font-size: clamp(12px, 3.4vw, 14px);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0;
+  text-decoration: none;
+  text-transform: none;
+  white-space: nowrap;
+}
+
+.story-book:focus-visible {
+  outline: 2px solid #f5f1e8;
+  outline-offset: 3px;
+}
+
 .story-note {
-  margin: 10px 0 0;
+  margin: 12px 0 0;
   font-size: 11px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: rgba(245, 241, 232, 0.7);
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .story-book { transition: transform 0.2s ease; }
+  .story-book:hover { transform: scale(1.03); }
 }
 
 @media (max-width: 800px) {
@@ -101,7 +130,7 @@
   }
 
   .story-ui {
-    padding-bottom: max(88px, calc(72px + env(safe-area-inset-bottom)));
+    padding-bottom: max(96px, calc(80px + env(safe-area-inset-bottom)));
   }
 }
 

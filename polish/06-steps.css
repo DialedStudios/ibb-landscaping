@@ -1,0 +1,82 @@
+/* Load after styles.css.
+   Citation #5e4636 on #f4f1e8 is 7.7:1. Clay #8d6e51 is 4.15:1. */
+
+.quote {
+  margin: 72px 0 0;
+  padding: 0;
+  max-width: 46ch;
+  color: #171714;
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(22px, 2.1vw, 28px);
+  line-height: 1.45;
+  letter-spacing: 0;
+  text-wrap: balance;
+}
+
+.quote cite {
+  display: block;
+  max-width: 46ch;
+  margin-top: 18px;
+  color: #5e4636;
+  font-family: var(--sans, Archivo), Arial, Helvetica, sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.45;
+  letter-spacing: 0.01em;
+  text-transform: none;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: clamp(24px, 3vw, 48px);
+  row-gap: 28px;
+  align-items: start;
+  margin-top: 56px;
+  padding-top: 0;
+  border-top: 1px solid #d7cbb9;
+}
+
+.steps article {
+  min-width: 0;
+  margin: 0;
+  padding: 24px 0 0;
+  border: 0;
+  color: #171714;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+
+.steps strong {
+  display: block;
+  margin: 0 0 8px;
+  padding: 0;
+  border: 0;
+  color: #5e4636;
+  font-family: var(--sans, Archivo), Arial, Helvetica, sans-serif;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.08em;
+  line-height: 1.2;
+  text-transform: none;
+}
+
+@media (max-width: 800px) {
+  .steps {
+    grid-template-columns: 1fr;
+    row-gap: 0;
+    border-top: 0;
+  }
+
+  .steps article {
+    padding: 22px 0 26px;
+    border-top: 1px solid #d7cbb9;
+  }
+}

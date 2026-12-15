@@ -1,0 +1,28 @@
+:focus-visible {
+  outline: 3px solid #171714;
+  outline-offset: 3px;
+}
+
+/* #171714 on the close green (#19382e) is about 1.4:1. Paper clears it. */
+.close :focus-visible {
+  outline-color: #f4f1e8;
+}
+
+button,
+.visit,
+.call,
+.dock,
+.frame,
+.phone {
+  min-height: 44px;
+}
+
+/* Keep full-bleed gallery photos. 44px is only a floor; tall frames stay taller. */
+.frame {
+  min-height: max(44px, 42vh);
+}
+
+/*
+  .note is #3e594c on #f4f1e8, contrast 6.79:1.
+  That meets WCAG AA for normal text (4.5:1), so the sage color stays.
+*/

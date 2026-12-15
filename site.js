@@ -10,7 +10,7 @@
     motionToggle.hidden = false;
     if (reduce || localStorage.getItem(motionKey) === "1") {
       document.documentElement.classList.add("no-motion");
-      motionToggle.textContent = "Motion off";
+      motionToggle.textContent = "Motion on";
     }
     motionToggle.addEventListener("click", function () {
       var off = document.documentElement.classList.toggle("no-motion");
@@ -57,6 +57,10 @@
     nodes.forEach(function (node) {
       if (motionAllowed()) observer.observe(node);
       else node.classList.add("is-in");
+    });
+  } else {
+    nodes.forEach(function (node) {
+      node.classList.add("is-in");
     });
   }
 

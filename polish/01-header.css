@@ -1,0 +1,95 @@
+/* Header, skip link, and keyboard focus. Headline type stays in styles.css. */
+
+.top {
+  mix-blend-mode: normal;
+  color: var(--paper);
+  font-family: -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  background: rgba(23, 23, 20, 0.84);
+  -webkit-backdrop-filter: blur(16px) saturate(1.35);
+  backdrop-filter: blur(16px) saturate(1.35);
+  box-shadow: inset 0 -1px 0 rgba(244, 241, 232, 0.18);
+  padding-top: 12px;
+  padding-top: max(12px, env(safe-area-inset-top));
+  padding-right: max(var(--gutter), env(safe-area-inset-right));
+  padding-bottom: 8px;
+  padding-left: max(var(--gutter), env(safe-area-inset-left));
+}
+
+.top nav {
+  align-items: center;
+}
+
+.mark {
+  font-family: var(--display);
+}
+
+.mark,
+.top nav a,
+.call,
+.skip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
+}
+
+.top nav a {
+  padding-inline: 2px;
+}
+
+.call {
+  border-bottom: 0;
+  padding: 0 4px;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.28em;
+}
+
+.skip {
+  font-family: -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  top: -120px;
+  padding: 0 16px;
+}
+
+.skip:focus {
+  top: max(12px, env(safe-area-inset-top));
+  left: max(12px, env(safe-area-inset-left));
+}
+
+.mark:focus-visible,
+.top nav a:focus-visible,
+.call:focus-visible,
+.skip:focus-visible {
+  outline: 3px solid var(--paper);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 3px var(--ink);
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .top {
+    background: var(--ink);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .top {
+    mix-blend-mode: normal;
+    background: Canvas;
+    color: CanvasText;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    box-shadow: none;
+  }
+
+  .mark:focus-visible,
+  .top nav a:focus-visible,
+  .call:focus-visible,
+  .skip:focus-visible {
+    outline: 3px solid Highlight;
+    box-shadow: none;
+  }
+}

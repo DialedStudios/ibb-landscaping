@@ -1,0 +1,23 @@
+/* Mobile call dock. a.dock keeps the 52px target ahead of the later 44px floor. */
+
+@media (max-width: 800px) {
+  a.dock {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    left: max(12px, env(safe-area-inset-left));
+    right: max(12px, env(safe-area-inset-right));
+    bottom: max(12px, env(safe-area-inset-bottom));
+    min-height: 52px;
+    padding: 0 18px;
+    border-radius: 14px;
+    line-height: 1.15;
+    text-align: center;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.22);
+  }
+
+  body {
+    /* Bar + home-indicator inset + gap, so the close section can scroll clear. */
+    padding-bottom: calc(52px + max(12px, env(safe-area-inset-bottom)) + 32px);
+  }
+}

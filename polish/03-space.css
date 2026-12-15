@@ -1,0 +1,66 @@
+/* Paper sections: one shared inset, vertical space on an 8px grid. */
+
+section.paper,
+section.close {
+  --page-inset: max(24px, env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px));
+  padding-top: 96px;
+  padding-bottom: 96px;
+  padding-left: var(--page-inset);
+  padding-right: var(--page-inset);
+}
+
+.paper .split {
+  gap: 48px;
+  margin-top: 0;
+}
+
+section.paper.work {
+  padding-bottom: 96px;
+}
+
+.paper .steps {
+  column-gap: 48px;
+  row-gap: 32px;
+  padding-top: 32px;
+}
+
+.paper .also {
+  column-gap: 24px;
+  row-gap: 16px;
+  padding-top: 32px;
+}
+
+@media (min-width: 801px) {
+  section.paper,
+  section.close {
+    --page-inset: max(64px, env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px));
+    padding-top: 128px;
+    padding-bottom: 128px;
+  }
+
+  .paper .split {
+    gap: 80px;
+  }
+
+  section.paper.work {
+    padding-bottom: 128px;
+  }
+
+  .paper .steps {
+    column-gap: 48px;
+    row-gap: 48px;
+    padding-top: 40px;
+  }
+
+  .paper .also {
+    column-gap: 32px;
+    padding-top: 40px;
+  }
+}
+
+@media (min-width: 1280px) {
+  section.paper,
+  section.close {
+    --page-inset: max(80px, env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px));
+  }
+}

@@ -152,6 +152,10 @@
     font-size: 34px;
   }
 
+  .offer {
+    grid-template-columns: 1fr;
+  }
+
   .payoff-row {
     width: 100%;
     justify-content: flex-end;
@@ -183,14 +187,14 @@
 }
 
 .payoff {
+  position: relative;
   background: #0c0c0b;
   color: #f5f1e8;
-  min-height: 80vh;
   display: grid;
   align-content: center;
   justify-items: center;
   text-align: center;
-  padding: 16vh 8vw;
+  padding: 12vh 6vw 10vh;
   font-family: Poppins, -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
@@ -213,27 +217,45 @@
 
 .offer {
   list-style: none;
-  margin: 22px auto 0;
+  margin: 36px auto 0;
   padding: 0;
   display: grid;
-  gap: 10px;
-  max-width: 28ch;
-  justify-items: center;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  width: min(720px, 100%);
+  text-align: left;
 }
 
 .offer li {
-  font-size: 18px;
-  line-height: 1.3;
-  color: rgba(245, 241, 232, 0.92);
+  margin: 0;
 }
 
 .offer a {
   display: flex;
-  align-items: center;
+  flex-direction: column;
   justify-content: center;
-  min-height: 44px;
-  color: inherit;
+  gap: 6px;
+  min-height: 88px;
+  padding: 16px 18px;
+  border: 1px solid rgba(201, 169, 97, 0.35);
+  border-radius: 16px;
+  background: rgba(245, 241, 232, 0.04);
+  color: #f5f1e8;
   text-decoration: none;
+  font-size: 17px;
+  line-height: 1.3;
+}
+
+.offer a span {
+  color: #c9a961;
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.offer a:focus-visible {
+  outline: 3px solid #c9a961;
+  outline-offset: 3px;
 }
 
 .payoff-row {
@@ -277,13 +299,15 @@
 }
 
 .payoff .motion-toggle {
-  margin-top: 28px;
-  min-height: 44px;
-  padding: 0 16px;
-  border-radius: 980px;
-  border: 1px solid rgba(245, 241, 232, 0.35);
+  position: absolute;
+  left: 20px;
+  bottom: 20px;
+  min-height: 36px;
+  padding: 0 12px;
+  border: 0;
   background: transparent;
-  color: #f5f1e8;
+  color: rgba(245, 241, 232, 0.45);
+  font-size: 12px;
 }
 
 .after {

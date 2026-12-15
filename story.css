@@ -139,3 +139,66 @@
     height: 100svh;
   }
 }
+
+.after {
+  background: #0c0c0b;
+  color: #f5f1e8;
+  padding: 18vh 8vw 16vh;
+  font-family: Poppins, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.after .kicker {
+  margin: 0 0 16px;
+  font-size: 12px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #c9a961;
+}
+
+.after h2 {
+  margin: 0;
+  max-width: 12ch;
+  font-size: clamp(36px, 5vw, 64px);
+  line-height: 1;
+  letter-spacing: -0.03em;
+  font-weight: 600;
+}
+
+.after > p {
+  max-width: 42ch;
+  margin: 20px 0 0;
+  font-size: 17px;
+  line-height: 1.5;
+  color: rgba(245, 241, 232, 0.82);
+}
+
+.after ul {
+  list-style: none;
+  margin: 28px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 22px;
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.after-also {
+  font-size: 14px;
+  color: rgba(245, 241, 232, 0.55);
+}
+
+.after .story-note {
+  color: rgba(245, 241, 232, 0.55);
+}
+
+.after .motion-toggle {
+  margin-top: 28px;
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 980px;
+  border: 1px solid rgba(245, 241, 232, 0.35);
+  background: transparent;
+  color: #f5f1e8;
+}

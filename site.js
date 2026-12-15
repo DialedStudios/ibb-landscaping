@@ -6,11 +6,11 @@
     var storyCaption = story.querySelector("[data-story-caption]");
     var bar = story.querySelector("[data-story-bar]");
     var lines = [
-      "The yard you have.",
+      "The house is done. The yard still looks like this.",
       "We clear it and level it.",
-      "The yard, in the model.",
-      "The plan you build from.",
-      "The yard you host in."
+      "We model it before anyone digs.",
+      "We hand you the plan.",
+      "This is the yard you walk out to."
     ];
     var reduceStory = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 

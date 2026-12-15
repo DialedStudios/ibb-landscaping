@@ -154,11 +154,25 @@
 
   .payoff-row {
     width: 100%;
+    justify-content: flex-end;
   }
 
-  .payoff-btn,
-  .payoff-phone {
-    min-height: 48px;
+  .payoff-btn {
+    min-height: 72px;
+    min-width: 0;
+    width: auto;
+    padding: 16px 22px;
+    font-size: 22px;
+  }
+
+  a.dock {
+    left: auto;
+    right: max(16px, env(safe-area-inset-right));
+    width: auto;
+    min-width: 168px;
+    min-height: 56px;
+    padding: 0 22px;
+    font-size: 18px;
   }
 }
 
@@ -231,15 +245,26 @@
 
 .payoff-btn {
   display: inline-flex;
+  flex-direction: column;
   align-items: center;
-  min-height: 48px;
-  padding: 0 22px;
-  border-radius: 980px;
+  justify-content: center;
+  gap: 2px;
+  min-height: 64px;
+  min-width: 220px;
+  padding: 14px 28px;
+  border-radius: 18px;
   background: #c9a961;
   color: #111;
   text-decoration: none;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 1.1;
+}
+
+.payoff-btn small {
+  font-size: 15px;
   font-weight: 600;
-  font-size: 16px;
+  letter-spacing: 0.02em;
 }
 
 .payoff .motion-toggle {
